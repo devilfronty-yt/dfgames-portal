@@ -1,1 +1,16 @@
-{"version":1,"games":[{"id":"esto-chomal-3d","title":"ESTO CHOMAL 3D","category":"arcade","description":"Explore the world and enjoy the 3D browser gaming experience.","url":"https://devilfronty-yt.github.io/esto-chomal-3d/","status":"PLAY NOW","symbol":"3D","featured":true}]}
+{
+  "version": 1,
+  "games": [
+    {
+      "id": "esto-chomal-3d",
+      "title": "ESTO CHOMAL 3D",
+      "category": "arcade",
+      "description": "Explore the world and enjoy the 3D browser gaming experience.",
+      "url": "https://devilfronty-yt.github.io/esto-chomal-3d/",
+      "image": "assets/game-logos/esto-chomal-3d.png",
+      "status": "PLAY NOW",
+      "symbol": "3D",
+      "featured": true
+    }
+  ]
+}
